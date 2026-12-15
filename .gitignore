@@ -1,0 +1,15 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Архивы релизов
+*.zip
+*.crx
+*.pem
+
+# Редакторы
+.vscode/
+.idea/
