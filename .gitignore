@@ -6,6 +6,7 @@ Desktop.ini
 .DS_Store
 
 # Архивы релизов
+dist/
 *.zip
 *.crx
 *.pem
